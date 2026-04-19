@@ -1,6 +1,5 @@
 import React from 'react';
 import { FaWhatsapp, FaFacebookF, FaPhone, FaHeart } from 'react-icons/fa';
-import { IoMdMoon } from 'react-icons/io';
 import '../styles/Footer.css';
 
 const Footer = () => {
@@ -51,21 +50,21 @@ const Footer = () => {
           <div className="footer-column">
             <h4>روابط سريعة</h4>
             <ul>
-              <li><a onClick={() => scrollToSection('hero')}>الرئيسية</a></li>
-              <li><a onClick={() => scrollToSection('about')}>عن الأكاديمية</a></li>
-              <li><a onClick={() => scrollToSection('courses')}>البرامج</a></li>
-              <li><a onClick={() => scrollToSection('testimonials')}>آراء الطلاب</a></li>
-              <li><a onClick={() => scrollToSection('contact')}>تواصل معنا</a></li>
+              <li><a href="#hero" onClick={(e) => { e.preventDefault(); scrollToSection('hero'); }}>الرئيسية</a></li>
+              <li><a href="#about" onClick={(e) => { e.preventDefault(); scrollToSection('about'); }}>عن الأكاديمية</a></li>
+              <li><a href="#courses" onClick={(e) => { e.preventDefault(); scrollToSection('courses'); }}>البرامج</a></li>
+              <li><a href="#testimonials" onClick={(e) => { e.preventDefault(); scrollToSection('testimonials'); }}>آراء الطلاب</a></li>
+              <li><a href="#contact" onClick={(e) => { e.preventDefault(); scrollToSection('contact'); }}>تواصل معنا</a></li>
             </ul>
           </div>
 
           <div className="footer-column">
             <h4>البرامج</h4>
             <ul>
-              <li><a onClick={() => scrollToSection('courses')}>تحفيظ القرآن</a></li>
-              <li><a onClick={() => scrollToSection('courses')}>التجويد والإتقان</a></li>
-              <li><a onClick={() => scrollToSection('courses')}>المراجعة والتثبيت</a></li>
-              <li><a onClick={() => scrollToSection('courses')}>إعداد المعلمين</a></li>
+              <li><a href="#courses" onClick={(e) => { e.preventDefault(); scrollToSection('courses'); }}>تحفيظ القرآن</a></li>
+              <li><a href="#courses" onClick={(e) => { e.preventDefault(); scrollToSection('courses'); }}>التجويد والإتقان</a></li>
+              <li><a href="#courses" onClick={(e) => { e.preventDefault(); scrollToSection('courses'); }}>المراجعة والتثبيت</a></li>
+              <li><a href="#courses" onClick={(e) => { e.preventDefault(); scrollToSection('courses'); }}>إعداد المعلمين</a></li>
             </ul>
           </div>
 

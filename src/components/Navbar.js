@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { FaQuran, FaBars, FaTimes } from 'react-icons/fa';
+import { FaBars, FaTimes } from 'react-icons/fa';
 import { IoMdMoon } from 'react-icons/io';
 import '../styles/Navbar.css';
 
@@ -54,7 +54,7 @@ const Navbar = () => {
           <ul className="navbar-links">
             {navLinks.map((link) => (
               <li key={link.id}>
-                <a onClick={() => scrollToSection(link.id)}>{link.label}</a>
+                <a href={`#${link.id}`} onClick={(e) => { e.preventDefault(); scrollToSection(link.id); }}>{link.label}</a>
               </li>
             ))}
             <li>
@@ -98,7 +98,8 @@ const Navbar = () => {
             {navLinks.map((link, i) => (
               <motion.a
                 key={link.id}
-                onClick={() => scrollToSection(link.id)}
+                href={`#${link.id}`}
+                onClick={(e) => { e.preventDefault(); scrollToSection(link.id); }}
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: i * 0.08 }}
