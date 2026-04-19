@@ -2,7 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
 import { FaWhatsapp, FaClock, FaUsers, FaGraduationCap } from 'react-icons/fa';
-import { BsBookHalf, BsMusicNoteBeamed, BsStarFill, BsPeopleFill } from 'react-icons/bs';
+import { BsBookHalf } from 'react-icons/bs';
 import { IoMdMoon } from 'react-icons/io';
 import { GiOpenBook } from 'react-icons/gi';
 import '../styles/Courses.css';

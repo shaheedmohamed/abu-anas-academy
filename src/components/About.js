@@ -1,8 +1,8 @@
 import React from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { FaQuran, FaCheckCircle, FaUserGraduate, FaAward, FaHeart } from 'react-icons/fa';
-import { BsStarFill, BsBookHalf } from 'react-icons/bs';
+import { FaCheckCircle, FaUserGraduate, FaAward, FaHeart } from 'react-icons/fa';
+import { BsBookHalf } from 'react-icons/bs';
 import { IoMdMoon } from 'react-icons/io';
 import '../styles/About.css';
 

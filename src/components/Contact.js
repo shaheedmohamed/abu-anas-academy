@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
 import { useInView } from 'react-intersection-observer';
-import { FaWhatsapp, FaPhone, FaFacebookF, FaMapMarkerAlt, FaPaperPlane } from 'react-icons/fa';
+import { FaWhatsapp, FaPhone, FaFacebookF, FaPaperPlane } from 'react-icons/fa';
 import '../styles/Contact.css';
 
 const FadeInUp = ({ children, delay = 0 }) => {
