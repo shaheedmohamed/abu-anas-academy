@@ -1,0 +1,104 @@
+:root {
+  --primary-green: #1a5c2a;
+  --primary-green-light: #2d8a4e;
+  --primary-green-dark: #0f3d1a;
+  --gold: #c8a24e;
+  --gold-light: #e8c96a;
+  --gold-dark: #9a7a2e;
+  --cream: #faf7f0;
+  --cream-dark: #f0ead6;
+  --white: #ffffff;
+  --text-dark: #1a1a2e;
+  --text-medium: #4a4a5a;
+  --text-light: #7a7a8a;
+  --shadow-sm: 0 2px 8px rgba(26, 92, 42, 0.08);
+  --shadow-md: 0 4px 20px rgba(26, 92, 42, 0.12);
+  --shadow-lg: 0 8px 40px rgba(26, 92, 42, 0.16);
+  --shadow-gold: 0 4px 20px rgba(200, 162, 78, 0.2);
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-smooth: 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  font-family: 'Cairo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: var(--cream);
+  color: var(--text-dark);
+  direction: rtl;
+  line-height: 1.7;
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Cairo', sans-serif;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.quran-text {
+  font-family: 'Scheherazade New', 'Amiri', serif;
+}
+
+.decorative-text {
+  font-family: 'Amiri', serif;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+::selection {
+  background-color: var(--gold);
+  color: var(--white);
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary-green-light);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-green);
+}
+
+@media (max-width: 768px) {
+  body {
+    line-height: 1.6;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    line-height: 1.25;
+  }
+}
